@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Naga Sai Varsha Katuru | AI, Software & Cloud Engineer</title>
-  <link id="faviconLink" rel="icon" type="image/png" href="v3.jpg" />
+  <link id="faviconLink" rel="icon" type="image/png" href="v3c.jpg" />
 
   <!-- Google Fonts: Plus Jakarta Sans (Headings), Inter (Body), JetBrains Mono (Code/Tags) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -370,16 +370,16 @@
 
             <!-- CTA Buttons & Quick Social Links -->
             <div class="flex flex-wrap items-center gap-3.5">
-              <a href="#projects" class="btn-primary px-6 py-3 rounded-xl text-sm font-medium shadow-sm inline-flex items-center gap-2">
+              <!-- <a href="#projects" class="btn-primary px-6 py-3 rounded-xl text-sm font-medium shadow-sm inline-flex items-center gap-2">
                 <span>View Projects</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                 </svg>
-              </a>
-
-              <!-- <a href="#contact" class="theme-card px-6 py-3 rounded-xl text-sm font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2">
-                <span>Get in Touch</span>
               </a> -->
+
+              <a href="#contact" class="theme-card px-6 py-3 rounded-xl text-sm font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2">
+                <span>Get in Touch</span>
+              </a>
 
               <div class="flex items-center gap-2 sm:ml-2">
                 <!-- GitHub -->
@@ -1460,45 +1460,6 @@
 
   <!-- Interactive Scripts -->
   <script>
-    (function generateRoundFavicon() {
-      const faviconEl = document.getElementById('faviconLink');
-      if (!faviconEl) return;
-
-      const size = 64;
-      const img = new Image();
-      img.crossOrigin = 'anonymous';
-
-      img.onload = function () {
-        try {
-          const canvas = document.createElement('canvas');
-          canvas.width = size;
-          canvas.height = size;
-          const ctx = canvas.getContext('2d');
-          if (!ctx) return;
-
-          // Clip drawing context to a circle
-          ctx.beginPath();
-          ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
-          ctx.closePath();
-          ctx.clip();
-
-          // Center-crop image while preserving aspect ratio (biased slightly toward upper/face area)
-          const scale = Math.max(size / img.width, size / img.height);
-          const drawWidth = img.width * scale;
-          const drawHeight = img.height * scale;
-          const dx = (size - drawWidth) / 2;
-          const dy = Math.min(0, (size - drawHeight) * 0.2);
-
-          ctx.drawImage(img, dx, dy, drawWidth, drawHeight);
-          faviconEl.type = 'image/png';
-          faviconEl.href = canvas.toDataURL('image/png');
-        } catch (err) {
-          // Keep existing favicon if canvas export is restricted by CORS
-        }
-      };
-
-      img.src = 'v3_2.jpg';
-    })();
     // 1. Set current year in footer
     document.getElementById('currentYear').textContent = new Date().getFullYear();
 
