@@ -1379,58 +1379,97 @@
 
             <!-- Interactive Quick Message Form -->
             <div class="lg:col-span-6">
-              <form id="contactForm" action="https://formsubmit.co/varshakaturu@gmail.com" method="POST" class="theme-subtle p-6 rounded-2xl space-y-4">
-  <input type="hidden" name="_subject" value="New Portfolio Message" />
-  <input type="hidden" name="_captcha" value="false" />
-  <input type="hidden" name="_template" value="table" />
-  <h3 class="font-display font-bold text-lg theme-text">Send a Quick Message</h3>
+              <form id="contactForm" class="theme-subtle p-6 rounded-2xl space-y-4">
 
-  <div>
-    <label for="senderName" class="block text-xs font-medium theme-muted mb-1.5">Your Name</label>
-    <input
-      id="senderName"
-      name="name"
-      type="text"
-      required
-      placeholder="Alex Morgan"
-      class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
-    />
-  </div>
+<h3 class="font-display font-bold text-lg theme-text">Send a Quick Message</h3>
 
-  <div>
-    <label for="senderEmail" class="block text-xs font-medium theme-muted mb-1.5">Your Email</label>
-    <input
-      id="senderEmail"
-      name="email"
-      type="email"
-      required
-      placeholder="alex@company.com"
-      class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
-    />
-  </div>
 
-  <div>
-    <label for="senderMessage" class="block text-xs font-medium theme-muted mb-1.5">Message</label>
-    <textarea
-      id="senderMessage"
-      name="message"
-      rows="3"
-      required
-      placeholder="Hi Varsha, I'd love to connect regarding..."
-      class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)] resize-none"
-    ></textarea>
-  </div>
 
-  <button
-    id="submitContactBtn"
-    type="submit"
-    class="w-full btn-primary py-3 rounded-xl text-sm font-medium cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
-  >
-    Send Message
-  </button>
+<div>
 
-  <p id="formFeedback" class="hidden text-xs accent-text font-medium text-center pt-1"></p>
+<label for="senderName" class="block text-xs font-medium theme-muted mb-1.5">Your Name</label>
+
+<input
+
+id="senderName"
+
+type="text"
+
+required
+
+placeholder="Alex Morgan"
+
+class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
+
+/>
+
+</div>
+
+
+
+<div>
+
+<label for="senderEmail" class="block text-xs font-medium theme-muted mb-1.5">Your Email</label>
+
+<input
+
+id="senderEmail"
+
+type="email"
+
+required
+
+placeholder="alex@company.com"
+
+class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
+
+/>
+
+</div>
+
+
+
+<div>
+
+<label for="senderMessage" class="block text-xs font-medium theme-muted mb-1.5">Message</label>
+
+<textarea
+
+id="senderMessage"
+
+rows="3"
+
+required
+
+placeholder="Hi Varsha, I'd love to connect regarding..."
+
+class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)] resize-none"
+
+></textarea>
+
+</div>
+
+
+
+<button
+
+type="submit"
+
+class="w-full btn-primary py-3 rounded-xl text-sm font-medium cursor-pointer"
+
+>
+
+Send Message
+
+</button>
+
+
+
+<p id="formFeedback" class="hidden text-xs accent-text font-medium text-center pt-1"></p>
+
 </form>
+
+
             </div>
 
           </div>
@@ -1573,11 +1612,7 @@
     }
 
     // 6. Quick Message Form Handler (Confirmation + Mailto Launch)
-    const contactForm = document.getElementById('contactForm');
-    const submitContactBtn = document.getElementById('submitContactBtn');
-    const formFeedback = document.getElementById('formFeedback');
-
-    const contactForm = document.getElementById('contactForm');
+   const contactForm = document.getElementById('contactForm');
 const submitContactBtn = document.getElementById('submitContactBtn');
 const formFeedback = document.getElementById('formFeedback');
 
@@ -1611,7 +1646,7 @@ contactForm.addEventListener('submit', async (e) => {
       throw new Error(data.message || 'Activation or submission error');
     }
   } catch (err) {
-    // Fallback to standard POST submission (triggers FormSubmit one-time activation page if not yet activated)
+    // Fallback to standard POST (triggers FormSubmit one-time activation email if not yet activated)
     formFeedback.textContent = 'Completing submission...';
     formFeedback.classList.remove('hidden');
     contactForm.submit();
