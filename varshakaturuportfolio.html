@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naga Sai Varsha Katuru | AI, Software & Cloud Engineer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings), Inter (Body), JetBrains Mono (Code/Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            ivory: {
+              bg: '#FAF8F5',
+              card: '#FFFFFF',
+              subtle: '#F3EFEA',
+              border: '#E6E0D6',
+            },
+            'slate editorial': {
+              text: '#1F2933',
+              muted: '#52606D',
+            },
+            midnight: {
+              bg: '#121619',
+              card: '#1A2024',
+              subtle: '#22292F',
+              border: '#2C353D',
+            },
+            sage: {
+              light: '#2F6F6D',
+              dark: '#5FB3B0',
+            },
+            champagne: {
+              light: '#B8894A',
+              dark: '#D6A868',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Theme CSS Variables for ultra-smooth, low-glare color transitions */
+    :root {
+      --bg-primary: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3EFEA;
+      --border-color: #E6E0D6;
+      --text-primary: #1F2933;
+      --text-secondary: #52606D;
+      --accent-primary: #2F6F6D;
+      --accent-primary-soft: rgba(47, 111, 109, 0.10);
+      --accent-secondary: #B8894A;
+      --accent-secondary-soft: rgba(184, 137, 74, 0.12);
+      --nav-bg: rgba(250, 248, 245, 0.84);
+      --card-shadow: 0 10px 30px -10px rgba(31, 41, 51, 0.06);
+      --card-shadow-hover: 0 18px 38px -12px rgba(47, 111, 109, 0.14);
+    }
+
+    html.dark {
+      --bg-primary: #121619;
+      --bg-card: #1A2024;
+      --bg-subtle: #22292F;
+      --border-color: #2B343C;
+      --text-primary: #ECEFF1;
+      --text-secondary: #9AA5B1;
+      --accent-primary: #5FB3B0;
+      --accent-primary-soft: rgba(95, 179, 176, 0.12);
+      --accent-secondary: #D6A868;
+      --accent-secondary-soft: rgba(214, 168, 104, 0.14);
+      --nav-bg: rgba(18, 22, 25, 0.84);
+      --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.35);
+      --card-shadow-hover: 0 18px 38px -12px rgba(95, 179, 176, 0.14);
+    }
+
+    /* Smooth global transitions across light and dark mode */
+    body,
+    .theme-surface,
+    .theme-card,
+    .theme-subtle,
+    .theme-border,
+    .theme-text,
+    .theme-muted,
+    .theme-pill,
+    nav {
+      transition:
+        background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .theme-nav {
+      background-color: var(--nav-bg);
+      border-bottom: 1px solid var(--border-color);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .theme-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+    }
+
+    .theme-card-hover:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-primary);
+      box-shadow: var(--card-shadow-hover);
+    }
+
+    .theme-subtle {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+
+    .theme-text {
+      color: var(--text-primary);
+    }
+
+    .theme-muted {
+      color: var(--text-secondary);
+    }
+
+    .accent-text {
+      color: var(--accent-primary);
+    }
+
+    .accent-gold-text {
+      color: var(--accent-secondary);
+    }
+
+    .accent-badge {
+      background-color: var(--accent-primary-soft);
+      color: var(--accent-primary);
+      border: 1px solid transparent;
+    }
+
+    .gold-badge {
+      background-color: var(--accent-secondary-soft);
+      color: var(--accent-secondary);
+    }
+
+    .btn-primary {
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+    }
+
+    html.dark .btn-primary {
+      color: #101618;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    /* Ambient soft gradient glow behind hero */
+    .hero-glow {
+      background: radial-gradient(circle at 20% 20%, var(--accent-primary-soft), transparent 55%),
+                  radial-gradient(circle at 80% 30%, var(--accent-secondary-soft), transparent 50%);
+    }
+
+    /* Theme-blended portrait framing with subtle ambient tint and edge vignette */
+    .portrait-frame {
+      position: relative;
+      background: linear-gradient(145deg, var(--accent-primary-soft), var(--accent-secondary-soft));
+    }
+
+    .portrait-frame img {
+      filter: contrast(1.02) saturate(0.95);
+      transition: filter 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.dark .portrait-frame img {
+      filter: brightness(0.92) contrast(1.04) saturate(0.9);
+    }
+
+    .portrait-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 50% 42%, transparent 46%, rgba(250, 248, 245, 0.65) 105%),
+        linear-gradient(180deg, rgba(250, 248, 245, 0.08) 0%, rgba(250, 248, 245, 0.35) 100%);
+      transition: background 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.dark .portrait-frame::after {
+      background:
+        radial-gradient(ellipse at 50% 42%, transparent 44%, rgba(18, 22, 25, 0.78) 105%),
+        linear-gradient(180deg, rgba(18, 22, 25, 0.14) 0%, rgba(18, 22, 25, 0.48) 100%);
+    }
+
+    .portrait-tint {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: linear-gradient(160deg, var(--accent-primary-soft), var(--accent-secondary-soft));
+      mix-blend-mode: soft-light;
+      opacity: 0.45;
+      transition: background 0.35s ease, opacity 0.35s ease;
+    }
+
+    html.dark .portrait-tint {
+      mix-blend-mode: overlay;
+      opacity: 0.38;
+    }
+
+    /* Scroll reveal utility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle pulse for active project dot */
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(1.25); }
+    }
+    .pulse-dot {
+      animation: softPulse 2.4s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Initialize theme immediately before first paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        const savedTheme = localStorage.getItem('varsha-portfolio-theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        // Fallback safely to light mode
+      }
+    })();
+  </script>
+</head>
+<body class="antialiased selection:bg-[#2F6F6D]/20 dark:selection:bg-[#5FB3B0]/25">
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="sticky top-0 z-50">
+    <nav class="theme-nav">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <!-- Brand Monogram & Name -->
+        <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+          <span class="w-9 h-9 rounded-xl flex items-center justify-center font-display font-bold text-sm tracking-tight accent-badge transition-transform duration-300 group-hover:scale-105">
+            VK
+          </span>
+          <span class="font-display font-bold text-base sm:text-lg tracking-tight theme-text">
+            Varsha Katuru
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center gap-7 text-sm font-medium theme-muted">
+          <a href="#about" class="hover:text-[var(--accent-primary)] transition-colors">About</a>
+          <a href="#projects" class="hover:text-[var(--accent-primary)] transition-colors">Projects & Cloud</a>
+          <a href="#experience" class="hover:text-[var(--accent-primary)] transition-colors">Experience</a>
+          <a href="#skills" class="hover:text-[var(--accent-primary)] transition-colors">Skills</a>
+          <a href="#education" class="hover:text-[var(--accent-primary)] transition-colors">Education</a>
+          <a href="#contact" class="hover:text-[var(--accent-primary)] transition-colors">Contact</a>
+        </div>
+
+        <!-- Right Controls: Smooth Theme Toggle & Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <button
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle color theme"
+            class="theme-subtle px-3 py-2 rounded-xl flex items-center gap-2 text-xs font-medium theme-text hover:border-[var(--accent-primary)] focus:outline-none cursor-pointer"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="sunIcon" class="w-4 h-4 hidden text-[#D6A868]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="moonIcon" class="w-4 h-4 text-[#2F6F6D]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="themeLabel" class="hidden sm:inline">Dark</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Open navigation menu"
+            class="md:hidden theme-subtle p-2 rounded-xl theme-text focus:outline-none"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="hidden md:hidden px-4 pt-2 pb-4 border-t border-[var(--border-color)] space-y-1 text-sm font-medium theme-muted">
+        <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">About</a>
+        <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">Projects & Cloud</a>
+        <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">Experience</a>
+        <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">Skills</a>
+        <a href="#education" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">Education & Certs</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-[var(--bg-subtle)]">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="relative hero-glow pt-14 pb-20 sm:pt-20 sm:pb-28">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-8">
+            <!-- Availability Pill -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full theme-card text-xs sm:text-sm font-medium theme-muted mb-6">
+              <span class="w-2 h-2 rounded-full bg-[#2F6F6D] dark:bg-[#5FB3B0] pulse-dot"></span>
+              <span>Open to Software Engineering, AI/ML & Cloud Roles · 2026 Graduate</span>
+            </div>
+
+            <!-- Name & Headline -->
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.4rem] tracking-tight leading-[1.15] theme-text mb-4">
+              Naga Sai Varsha Katuru
+            </h1>
+
+            <p class="font-display font-semibold text-xl sm:text-2xl lg:text-[1.65rem] leading-snug accent-text mb-5">
+              Engineering Intelligent Software & Cloud Systems — From Data and AI to Scalable APIs.
+            </p>
+
+            <!-- Short Summary -->
+            <p class="text-base sm:text-lg leading-relaxed theme-muted mb-8 max-w-2xl">
+              AI & Data Science grad (<span class="font-semibold theme-text">9.35 CGPA</span>) building backend APIs, applied ML/GenAI (RAG, LLMs, Agentic AI), and Azure DevOps/Terraform workflows on a Java, Python, MySQL, and core CS foundation.
+            </p>
+
+            <!-- CTA Buttons & Quick Social Links -->
+            <div class="flex flex-wrap items-center gap-3.5">
+              <a href="#projects" class="btn-primary px-6 py-3 rounded-xl text-sm font-medium shadow-sm inline-flex items-center gap-2">
+                <span>View Projects</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+              </a>
+
+              <a href="#contact" class="theme-card px-6 py-3 rounded-xl text-sm font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2">
+                <span>Get in Touch</span>
+              </a>
+
+              <div class="flex items-center gap-2 sm:ml-2">
+                <!-- GitHub -->
+                <a
+                  href="https://github.com/varshakaturu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub Profile"
+                  class="theme-card p-3 rounded-xl theme-muted hover:text-[var(--accent-primary)] hover:border-[var(--accent-primary)]"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a
+                  href="https://linkedin.com/in/varshakaturu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn Profile"
+                  class="theme-card p-3 rounded-xl theme-muted hover:text-[var(--accent-primary)] hover:border-[var(--accent-primary)]"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </a>
+
+                <!-- LeetCode -->
+                <a
+                  href="https://leetcode.com/u/varshakaturu/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LeetCode Profile"
+                  title="LeetCode Profile"
+                  class="theme-card p-3 rounded-xl theme-muted hover:text-[var(--accent-primary)] hover:border-[var(--accent-primary)]"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"></path>
+                  </svg>
+                </a>
+
+                <!-- Copy Email Quick Button -->
+                <button
+                  type="button"
+                  onclick="copyEmailToClipboard()"
+                  aria-label="Copy Email Address"
+                  title="Copy varshakaturu@gmail.com"
+                  class="theme-card p-3 rounded-xl theme-muted hover:text-[var(--accent-primary)] hover:border-[var(--accent-primary)] cursor-pointer"
+                >
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Theme-Blended Headshot Card -->
+          <div class="lg:col-span-4 flex justify-center lg:justify-end">
+            <div class="theme-card p-3 rounded-3xl max-w-xs sm:max-w-sm w-full">
+              <div class="portrait-frame relative aspect-[4/5] w-full rounded-2xl overflow-hidden">
+                <!-- Replace src below with a direct image URL or data:image/jpeg;base64,... string for Google Sites -->
+                <img
+                  src="v3.jpg"
+                  alt="Naga Sai Varsha Katuru headshot"
+                  onerror="this.onerror=null;this.src='https://placehold.co/640x800/F3EFEA/1F2933?text=Varsha+Katuru';"
+                  class="w-full h-full object-cover object-top"
+                />
+                <div class="portrait-tint"></div>
+              </div>
+              <div class="pt-3.5 pb-1 px-2 flex items-center justify-between text-xs">
+                <span class="font-medium theme-text">Varsha Katuru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-16 sm:py-20 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Narrative Column -->
+          <div class="lg:col-span-7 space-y-5">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">01 · About Me</span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1">
+                Where Smart Data Meets Solid Software Engineering
+              </h2>
+            </div>
+
+            <p class="text-base leading-relaxed theme-muted">
+              I love the intersection where smart data and solid software engineering meet. With a B.Tech in AI & Data Science (9.35 CGPA), I build reliable applications across Python, Java, and cloud-ready backend systems, grounded in strong computer science fundamentals.
+            </p>
+
+            <p class="text-base leading-relaxed theme-muted">
+              I am especially drawn to applied AI—from computer vision to modern RAG and Agentic AI workflows—as well as clean API architecture and automated cloud delivery. Whether I am experimenting with reinforcement learning, designing database-backed features, or streamlining deployments, I care most about creating tools that genuinely help people and hold up in practice.
+            </p>
+
+            <div class="theme-subtle p-4 rounded-2xl flex items-start gap-3">
+              <span class="w-8 h-8 rounded-xl gold-badge flex items-center justify-center shrink-0 font-mono text-sm font-bold">
+                ★
+              </span>
+              <p class="text-sm leading-relaxed theme-muted">
+                <strong class="theme-text">Gold Medalist:</strong> Recognized with a Gold Medal for academic excellence and consistent performance throughout my engineering studies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Highlight Stat Cards -->
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="theme-card p-5 rounded-2xl">
+              <div class="font-display font-extrabold text-2xl accent-text">9.35 CGPA</div>
+              <div class="text-sm font-semibold theme-text mt-1">B.Tech AI & DS</div>
+              <p class="text-xs theme-muted mt-1">LBRCE · Class of 2026</p>
+            </div>
+
+            <div class="theme-card p-5 rounded-2xl">
+              <div class="font-display font-extrabold text-2xl accent-gold-text">4 Internships</div>
+              <div class="text-sm font-semibold theme-text mt-1">Research & Applied AI</div>
+              <p class="text-xs theme-muted mt-1">ISRO, EduSkills, Edunet, BIST</p>
+            </div>
+
+            <div class="theme-card p-5 rounded-2xl">
+              <div class="font-display font-extrabold text-2xl accent-text">6 Certifications</div>
+              <div class="text-sm font-semibold theme-text mt-1">Cloud, DevOps & ML</div>
+              <p class="text-xs theme-muted mt-1">AWS, Infosys, Smart Interviews</p>
+            </div>
+
+            <div class="theme-card p-5 rounded-2xl">
+              <div class="font-display font-extrabold text-2xl accent-gold-text">End-to-End</div>
+              <div class="text-sm font-semibold theme-text mt-1">Multi-Domain Stack</div>
+              <p class="text-xs theme-muted mt-1">AI/ML · Backend · Cloud IaC · React</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & CLOUD CASE STUDIES SECTION -->
+    <section id="projects" class="py-16 sm:py-20 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">02 · Featured Work</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1">
+              Projects & Cloud Case Studies
+            </h2>
+            <p class="text-sm sm:text-base theme-muted mt-2 max-w-2xl">
+              Full-stack web applications, applied AI/ML pipelines, robotic simulation work, and production-minded Azure & AWS cloud architectures.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div id="filterTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by category">
+            <button type="button" data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs font-medium btn-primary cursor-pointer">
+              All
+            </button>
+            <button type="button" data-filter="ai" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-medium theme-card theme-muted hover:text-[var(--accent-primary)] cursor-pointer">
+              AI & ML
+            </button>
+            <button type="button" data-filter="web" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-medium theme-card theme-muted hover:text-[var(--accent-primary)] cursor-pointer">
+              Full-Stack & Web
+            </button>
+            <button type="button" data-filter="cloud" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-medium theme-card theme-muted hover:text-[var(--accent-primary)] cursor-pointer">
+              Cloud & DevOps
+            </button>
+            <button type="button" data-filter="robotics" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-medium theme-card theme-muted hover:text-[var(--accent-primary)] cursor-pointer">
+              Robotics
+            </button>
+          </div>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- 1. Epic Eats (Active / Live) -->
+          <article data-categories="web" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  Full-Stack & Web
+                </span>
+                <span class="inline-flex items-center gap-1.5 font-mono text-xs px-2.5 py-1 rounded-full gold-badge font-medium">
+                  <span class="w-1.5 h-1.5 rounded-full bg-current pulse-dot"></span>
+                  Active · Live on Vercel
+                </span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Epic Eats — React Food Delivery App
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                Responsive React food delivery web application enabling users to browse meals with descriptions and prices, manage a shopping cart, and complete checkout seamlessly across devices.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Developing and maintaining a responsive React food delivery app deployed on Vercel (<code class="font-mono text-xs px-1.5 py-0.5 rounded theme-subtle">vercel --prod</code>).</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Built meal browsing with descriptions and pricing, interactive cart management, and streamlined order checkout.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">React</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">JavaScript</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">HTML5</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">CSS3</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Node.js</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Vercel</span>
+              </div>
+
+              <div class="pt-4 border-t border-[var(--border-color)] flex items-center justify-between">
+                <a
+                  href="https://github.com/varshakaturu/EpicEats"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-medium accent-text hover:underline"
+                >
+                  <span>View Repository</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                  </svg>
+                </a>
+                <span class="font-mono text-xs theme-muted">GitHub · varshakaturu</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Calm Mind -->
+          <article data-categories="ai web" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  AI & ML · Backend
+                </span>
+                <span class="font-mono text-xs theme-muted">REST APIs & NLP</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Calm Mind — AI-Powered Mental Health Platform
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                AI-powered mental health support platform featuring an intelligent conversational chatbot, mood tracking, journal analysis, and personalized behavioral insights.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Designed and developed backend workflows and REST APIs using Python, Flask, and SQLAlchemy.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Structured relational database schemas and API operations to store user entries and deliver personalized insights.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Flask</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">SQLAlchemy</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">REST APIs</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Geo-Summarizer -->
+          <article data-categories="ai" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  AI & ML · NLP
+                </span>
+                <span class="font-mono text-xs theme-muted">Information Extraction</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Geo-Summarizer — News Summarization & Location Extraction
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                AI/NLP pipeline that condenses news articles, extracts geographic locations, and supports interactive question-answering workflows over unstructured text.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Applied NLP text processing and named-entity/location extraction to turn news feeds into location-aware summaries.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Built retrieval and Q&A workflows to help users query key facts and regional context efficiently.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">NLP</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Entity Extraction</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Retrieval & Q&A</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Data Processing</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Crash Alert -->
+          <article data-categories="ai" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  AI & ML · Computer Vision
+                </span>
+                <span class="font-mono text-xs theme-muted">Real-Time Video</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Crash Alert — Real-Time Accident Detection Application
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                Real-time computer vision solution designed for automated road accident detection across continuous video streams.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Implemented video-processing and YOLOv4 object-detection pipelines in Python and OpenCV.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Engineered frame-level event identification logic to detect accident-related anomalies reliably.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">OpenCV</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">YOLOv4</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Computer Vision</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Machine Learning</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Cloud Use Case 01: Secure 3-Tier Architecture on Azure -->
+          <article data-categories="cloud" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  Cloud & DevOps · Use Case 01
+                </span>
+                <span class="font-mono text-xs theme-muted">2 Weeks · Azure</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Secure 3-Tier Architecture on Microsoft Azure
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                Segmented 3-tier enterprise cloud environment within an Azure Virtual Network isolating Web, Application/API, and Database subnets for controlled east-west traffic flow.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Deployed internet-facing Web VMs, App/API VMs, and a restricted Database tier inside an isolated VNet.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Enforced strict tier-to-tier access via Network Security Groups (HTTP/HTTPS Web→App, SQL App→DB only), Azure Firewall, and Application Gateway.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Microsoft Azure</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Azure VNet</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">NSGs & Firewall</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">App Gateway</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Virtual Machines</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Cloud Use Case 02: CI/CD Pipeline with Terraform -->
+          <article data-categories="cloud" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  Cloud & DevOps · Use Case 02
+                </span>
+                <span class="font-mono text-xs theme-muted">3 Weeks · IaC</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                CI/CD Pipeline with Terraform (IaC) on Azure DevOps
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                End-to-end automated Infrastructure-as-Code delivery pipeline provisioning Azure resource groups, VNets, and VMs with gated approvals and post-deployment validation.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Automated <code class="font-mono text-xs px-1.5 py-0.5 rounded theme-subtle">terraform init</code>, <code class="font-mono text-xs px-1.5 py-0.5 rounded theme-subtle">validate</code>, and <code class="font-mono text-xs px-1.5 py-0.5 rounded theme-subtle">plan</code> stages with manual approval gates before automated <code class="font-mono text-xs px-1.5 py-0.5 rounded theme-subtle">apply</code>.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Configured secure Azure service connections, multi-environment variable groups, and Azure Portal health/network checks.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Azure DevOps</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Terraform (IaC)</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Az CLI</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">CI/CD</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Git & GitHub</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Cloud Use Case 03: Multi-Cloud & Agentic Engineering -->
+          <article data-categories="cloud ai" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  Cloud & Agentic AI · Use Case 03
+                </span>
+                <span class="font-mono text-xs theme-muted">Multi-Cloud</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                Multi-Cloud Foundations & Agentic Engineering Workflows
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                Hands-on AWS cloud infrastructure management paired with structured agentic AI engineering loops for rapid cloud and AI solution iteration.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Deployed and managed Windows/Linux EC2 instances alongside VPC, S3, IAM, RDS, and AWS CDK infrastructure patterns.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Applied agentic AI assistants (Claude, Grok, Vertex AI, Google Antigravity) across iterative <span class="font-mono text-xs">design → code → review → refine</span> loops with manual security validation.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">AWS (EC2/VPC/S3/IAM/RDS)</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">AWS CDK</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Vertex AI</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Claude & Grok</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Agentic AI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. ISRO Robotic Manipulator Simulation -->
+          <article data-categories="robotics ai" class="project-card theme-card theme-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium">
+                  Robotics & RL · ISRO Research
+                </span>
+                <span class="font-mono text-xs theme-muted">PyBullet Simulation</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl theme-text mb-2">
+                6-DOF Robotic Manipulator Control & RL Simulation
+              </h3>
+
+              <p class="text-sm theme-muted leading-relaxed mb-4">
+                Physics-based simulation and control of a 6-DOF KUKA robotic arm at Satish Dhawan Space Center (ISRO) combining inverse kinematics and reinforcement learning.
+              </p>
+
+              <ul class="space-y-2 text-sm theme-muted mb-5">
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Modeled joint kinematics and target-reaching trajectories in PyBullet using URDF models and inverse kinematics.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="accent-text mt-1">•</span>
+                  <span>Trained and evaluated reinforcement learning control policies using Gymnasium and Stable Baselines3.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--border-color)]">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">PyBullet</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Inverse Kinematics</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Gymnasium</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Stable Baselines3</span>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">URDF</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE SECTION -->
+    <section id="experience" class="py-16 sm:py-20 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-12">
+          <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">03 · Experience</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1">
+            Internships & Research Experience
+          </h2>
+        </div>
+
+        <div class="relative pl-6 sm:pl-8 border-l-2 border-[var(--border-color)] space-y-8">
+
+          <!-- Internship 1: ISRO -->
+          <div class="relative theme-card rounded-2xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-[var(--accent-primary)] ring-4 ring-[var(--bg-primary)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl theme-text">
+                  Research Intern — Satish Dhawan Space Center (ISRO)
+                </h3>
+                <p class="text-sm font-medium accent-text">Sriharikota, India</p>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full theme-subtle theme-muted self-start sm:self-center">
+                June – July 2025
+              </span>
+            </div>
+            <p class="text-sm theme-muted leading-relaxed mb-4">
+              Simulated and controlled a 6-DOF KUKA robotic manipulator in PyBullet using inverse kinematics and reinforcement learning workflows to execute target-oriented manipulation tasks.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">PyBullet</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Inverse Kinematics</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Gymnasium</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Stable Baselines3</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">URDF</span>
+            </div>
+          </div>
+
+          <!-- Internship 2: Google AI-ML (EduSkills) -->
+          <div class="relative theme-card rounded-2xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-[var(--accent-secondary)] ring-4 ring-[var(--bg-primary)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl theme-text">
+                  Google AI-ML Intern — EduSkills Foundation
+                </h3>
+                <p class="text-sm font-medium accent-gold-text">Virtual · Cloud & Vision AI</p>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full theme-subtle theme-muted self-start sm:self-center">
+                June – September 2024
+              </span>
+            </div>
+            <ul class="space-y-2 text-sm theme-muted leading-relaxed mb-4">
+              <li class="flex items-start gap-2">
+                <span class="accent-gold-text mt-1">•</span>
+                <span>Optimized convolutional neural networks (CNNs) for image classification and object detection, increasing model accuracy by <strong class="theme-text">15%</strong> and reducing inference time by <strong class="theme-text">25%</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="accent-gold-text mt-1">•</span>
+                <span>Enhanced an AI-powered product image search system with feature extraction techniques, improving search relevance by <strong class="theme-text">30%</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="accent-gold-text mt-1">•</span>
+                <span>Applied data augmentation and transfer learning to boost generalization and reduce overfitting by <strong class="theme-text">20%</strong>, deploying models on Google Cloud AI & Vertex AI (<strong class="theme-text">40%</strong> faster deployment).</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">TensorFlow</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">OpenCV</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Google Cloud AI</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Vertex AI</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">NumPy & Pandas</span>
+            </div>
+          </div>
+
+          <!-- Internship 3: Edunet Foundation -->
+          <div class="relative theme-card rounded-2xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-[var(--accent-primary)] ring-4 ring-[var(--bg-primary)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl theme-text">
+                  Emerging Technologies (AI & Cloud) Intern — Edunet Foundation
+                </h3>
+                <p class="text-sm font-medium accent-text">Virtual · Applied Machine Learning</p>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full theme-subtle theme-muted self-start sm:self-center">
+                July – September 2024
+              </span>
+            </div>
+            <ul class="space-y-2 text-sm theme-muted leading-relaxed mb-4">
+              <li class="flex items-start gap-2">
+                <span class="accent-text mt-1">•</span>
+                <span>Developed and evaluated <strong class="theme-text">5+ machine learning models</strong> on structured datasets, raising accuracy by <strong class="theme-text">10–15%</strong> through feature engineering and hyperparameter tuning.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="accent-text mt-1">•</span>
+                <span>Conducted exploratory data analysis (EDA) and selected top classification/regression algorithms using precision and recall metrics, while cutting training time by <strong class="theme-text">20%</strong> via preprocessing optimization.</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Scikit-learn</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">NumPy</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Pandas</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">EDA & Feature Engineering</span>
+            </div>
+          </div>
+
+          <!-- Internship 4: BIST Technologies -->
+          <div class="relative theme-card rounded-2xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-[var(--accent-secondary)] ring-4 ring-[var(--bg-primary)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-display font-bold text-lg sm:text-xl theme-text">
+                  Machine Learning Intern — BIST Technologies Private Limited
+                </h3>
+                <p class="text-sm font-medium accent-gold-text">Vijayawada, India</p>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full theme-subtle theme-muted self-start sm:self-center">
+                June 2024
+              </span>
+            </div>
+            <p class="text-sm theme-muted leading-relaxed mb-4">
+              Developed and optimized a real-time vehicle detection system using OpenCV, improving detection reliability and consistency across continuous video streams.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Python</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">OpenCV</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md theme-subtle theme-muted">Video Stream Processing</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="py-16 sm:py-20 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">04 · Capabilities</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1">
+            Technical Skills & Tooling
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Group 1 -->
+          <div class="theme-card rounded-2xl p-6">
+            <h3 class="font-display font-bold text-base theme-text mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[var(--accent-primary)]"></span>
+              Programming & Databases
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Java</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Python</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">SQL (MySQL)</span>
+            </div>
+          </div>
+
+          <!-- Group 2 -->
+          <div class="theme-card rounded-2xl p-6">
+            <h3 class="font-display font-bold text-base theme-text mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[var(--accent-secondary)]"></span>
+              Web & Backend Development
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">React</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">JavaScript</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">HTML5</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">CSS3</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">REST APIs</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Flask</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">SQLAlchemy</span>
+            </div>
+          </div>
+
+          <!-- Group 3 -->
+          <div class="theme-card rounded-2xl p-6">
+            <h3 class="font-display font-bold text-base theme-text mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[var(--accent-primary)]"></span>
+              Core CS Fundamentals
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Data Structures & Algorithms</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Object-Oriented Programming</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Computer Networks</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Operating Systems</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">System Design Basics</span>
+            </div>
+          </div>
+
+          <!-- Group 4 -->
+          <div class="theme-card rounded-2xl p-6 lg:col-span-2">
+            <h3 class="font-display font-bold text-base theme-text mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[var(--accent-secondary)]"></span>
+              AI, Machine Learning & Generative AI
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Machine Learning</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Deep Learning</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Computer Vision (OpenCV, YOLOv4)</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">TensorFlow</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Scikit-learn</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">NLP</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Generative AI</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">RAG</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">LLMs</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Agentic AI</span>
+            </div>
+          </div>
+
+          <!-- Group 5 -->
+          <div class="theme-card rounded-2xl p-6">
+            <h3 class="font-display font-bold text-base theme-text mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[var(--accent-primary)]"></span>
+              Cloud & DevOps
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Microsoft Azure</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Azure DevOps</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Terraform (IaC)</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">CI/CD</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">AWS (EC2/VPC/S3/IAM/RDS/CDK)</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Google Cloud / Vertex AI</span>
+              <span class="font-mono text-xs px-3 py-1.5 rounded-lg theme-subtle theme-text">Git & GitHub Copilot</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS SECTION -->
+    <section id="education" class="py-16 sm:py-20 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+          <!-- Education Column -->
+          <div>
+            <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">05 · Academic Background</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1 mb-6">
+              Education
+            </h2>
+
+            <div class="space-y-4">
+              <div class="theme-card rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 class="font-display font-bold text-base sm:text-lg theme-text">
+                      B.Tech. in Artificial Intelligence & Data Science
+                    </h3>
+                    <p class="text-sm theme-muted mt-1">Lakireddy Bali Reddy College of Engineering</p>
+                  </div>
+                  <span class="font-mono text-xs px-2.5 py-1 rounded-lg accent-badge font-medium shrink-0">
+                    2026
+                  </span>
+                </div>
+                <div class="mt-3 pt-3 border-t border-[var(--border-color)] flex items-center justify-between text-xs">
+                  <span class="theme-muted">Cumulative GPA</span>
+                  <span class="font-mono font-semibold accent-text text-sm">9.35 / 10.0</span>
+                </div>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 class="font-display font-bold text-base theme-text">
+                      Senior Secondary (Class XII)
+                    </h3>
+                    <p class="text-sm theme-muted mt-1">Sri Chaitanya Junior College</p>
+                  </div>
+                  <span class="font-mono text-xs px-2.5 py-1 rounded-lg theme-subtle theme-muted shrink-0">
+                    2022
+                  </span>
+                </div>
+                <div class="mt-3 pt-3 border-t border-[var(--border-color)] flex items-center justify-between text-xs">
+                  <span class="theme-muted">Aggregate Percentage</span>
+                  <span class="font-mono font-semibold theme-text">82.3%</span>
+                </div>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 class="font-display font-bold text-base theme-text">
+                      Secondary School (Class X)
+                    </h3>
+                    <p class="text-sm theme-muted mt-1">Atkinson Senior Secondary School</p>
+                  </div>
+                  <span class="font-mono text-xs px-2.5 py-1 rounded-lg theme-subtle theme-muted shrink-0">
+                    2020
+                  </span>
+                </div>
+                <div class="mt-3 pt-3 border-t border-[var(--border-color)] flex items-center justify-between text-xs">
+                  <span class="theme-muted">Aggregate Percentage</span>
+                  <span class="font-mono font-semibold theme-text">88.8%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Column -->
+          <div>
+            <span class="font-mono text-xs uppercase tracking-wider accent-gold-text font-medium">06 · Credentials</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1 mb-6">
+              Certifications
+            </h2>
+
+            <div class="space-y-4">
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">CI/CD - DevOps</h3>
+                  <p class="text-sm theme-muted mt-0.5">Infosys Springboard</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full gold-badge font-medium shrink-0">
+                  Nov 2025
+                </span>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">Machine Learning Foundations</h3>
+                  <p class="text-sm theme-muted mt-0.5">AWS Academy</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full accent-badge font-medium shrink-0">
+                  Apr 2025
+                </span>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">Smart Coder (DSA & Problem Solving)</h3>
+                  <p class="text-sm theme-muted mt-0.5">Smart Interviews</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full gold-badge font-medium shrink-0">
+                  Mar 2025
+                </span>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">AWS Certified Cloud Practitioner</h3>
+                  <p class="text-sm theme-muted mt-0.5">Amazon Web Services</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full accent-badge font-medium shrink-0">
+                  Feb 2025
+                </span>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">Additional Certification Title</h3>
+                  <p class="text-sm theme-muted mt-0.5">Issuing Organization (Update from sheet)</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full gold-badge font-medium shrink-0">
+                  Date
+                </span>
+              </div>
+
+              <div class="theme-card rounded-2xl p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-base theme-text">Additional Certification Title</h3>
+                  <p class="text-sm theme-muted mt-0.5">Issuing Organization (Update from sheet)</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full accent-badge font-medium shrink-0">
+                  Date
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-16 sm:py-24 border-t border-[var(--border-color)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="theme-card rounded-3xl p-6 sm:p-10 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+            <!-- Direct Contact Details -->
+            <div class="lg:col-span-6 space-y-6">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-wider accent-text font-medium">07 · Connect</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl theme-text mt-1">
+                  Let's Build Something Meaningful
+                </h2>
+                <p class="text-sm sm:text-base theme-muted mt-3 leading-relaxed">
+                  I am actively exploring full-time opportunities in Software Engineering, AI/ML, and Cloud/DevOps. Feel free to reach out directly or send a quick note.
+                </p>
+              </div>
+
+              <div class="space-y-3.5 text-sm">
+                <!-- Email with Copy Action -->
+                <div class="theme-subtle p-3.5 rounded-2xl flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <span class="w-9 h-9 rounded-xl accent-badge flex items-center justify-center shrink-0">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                      </svg>
+                    </span>
+                    <div class="truncate">
+                      <div class="text-xs theme-muted">Email</div>
+                      <a href="mailto:varshakaturu@gmail.com" class="font-medium theme-text hover:underline truncate block">
+                        varshakaturu@gmail.com
+                      </a>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="copyEmailToClipboard()"
+                    class="px-3 py-1.5 rounded-lg theme-card text-xs font-medium theme-text hover:border-[var(--accent-primary)] shrink-0 cursor-pointer"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <!-- Location -->
+                <div class="theme-subtle p-3.5 rounded-2xl flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-xl accent-badge flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="text-xs theme-muted">Location</div>
+                    <div class="font-medium theme-text">Vijayawada, India</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Social Links Row -->
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a
+                  href="https://linkedin.com/in/varshakaturu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="theme-subtle px-4 py-2.5 rounded-xl text-xs font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2"
+                >
+                  <span>LinkedIn</span>
+                  <span class="theme-muted">↗</span>
+                </a>
+                <a
+                  href="https://github.com/varshakaturu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="theme-subtle px-4 py-2.5 rounded-xl text-xs font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2"
+                >
+                  <span>GitHub</span>
+                  <span class="theme-muted">↗</span>
+                </a>
+                <a
+                  href="https://leetcode.com/u/varshakaturu/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="theme-subtle px-4 py-2.5 rounded-xl text-xs font-medium theme-text hover:border-[var(--accent-primary)] inline-flex items-center gap-2"
+                >
+                  <span>LeetCode</span>
+                  <span class="theme-muted">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Quick Message Form -->
+            <div class="lg:col-span-6">
+              <form id="contactForm" class="theme-subtle p-6 rounded-2xl space-y-4">
+                <h3 class="font-display font-bold text-lg theme-text">Send a Quick Message</h3>
+
+                <div>
+                  <label for="senderName" class="block text-xs font-medium theme-muted mb-1.5">Your Name</label>
+                  <input
+                    id="senderName"
+                    type="text"
+                    required
+                    placeholder="Alex Morgan"
+                    class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
+                  />
+                </div>
+
+                <div>
+                  <label for="senderEmail" class="block text-xs font-medium theme-muted mb-1.5">Your Email</label>
+                  <input
+                    id="senderEmail"
+                    type="email"
+                    required
+                    placeholder="alex@company.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)]"
+                  />
+                </div>
+
+                <div>
+                  <label for="senderMessage" class="block text-xs font-medium theme-muted mb-1.5">Message</label>
+                  <textarea
+                    id="senderMessage"
+                    rows="3"
+                    required
+                    placeholder="Hi Varsha, I'd love to connect regarding..."
+                    class="w-full px-3.5 py-2.5 rounded-xl theme-card text-sm theme-text focus:outline-none focus:border-[var(--accent-primary)] resize-none"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full btn-primary py-3 rounded-xl text-sm font-medium cursor-pointer"
+                >
+                  Send Message
+                </button>
+
+                <p id="formFeedback" class="hidden text-xs accent-text font-medium text-center pt-1"></p>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-[var(--border-color)] py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs theme-muted">
+      <div>
+        © <span id="currentYear"></span> Naga Sai Varsha Katuru. Crafted with care.
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="#top" class="hover:text-[var(--accent-primary)] transition-colors">Back to Top ↑</a>
+        <a href="https://github.com/varshakaturu" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent-primary)] transition-colors">GitHub</a>
+        <a href="https://linkedin.com/in/varshakaturu" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent-primary)] transition-colors">LinkedIn</a>
+        <a href="https://leetcode.com/u/varshakaturu/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent-primary)] transition-colors">LeetCode</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Clipboard / Actions -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 theme-card px-4 py-3 rounded-xl shadow-lg text-xs font-medium theme-text border-[var(--accent-primary)] opacity-0 translate-y-3 pointer-events-none transition-all duration-300 flex items-center gap-2"
+  >
+    <span class="w-2 h-2 rounded-full bg-[var(--accent-primary)]"></span>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // 1. Set current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // 2. Smooth Light / Dark Mode Toggle with LocalStorage Persistence
+    const themeToggleBtn = document.getElementById('themeToggle');
+    const sunIcon = document.getElementById('sunIcon');
+    const moonIcon = document.getElementById('moonIcon');
+    const themeLabel = document.getElementById('themeLabel');
+
+    function syncThemeUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      if (isDark) {
+        sunIcon.classList.remove('hidden');
+        moonIcon.classList.add('hidden');
+        themeLabel.textContent = 'Light';
+      } else {
+        sunIcon.classList.add('hidden');
+        moonIcon.classList.remove('hidden');
+        themeLabel.textContent = 'Dark';
+      }
+    }
+
+    syncThemeUI();
+
+    themeToggleBtn.addEventListener('click', () => {
+      const root = document.documentElement;
+      root.classList.toggle('dark');
+      const isDark = root.classList.contains('dark');
+      try {
+        localStorage.setItem('varsha-portfolio-theme', isDark ? 'dark' : 'light');
+      } catch (e) {
+        // Ignore storage errors in sandboxed iframes
+      }
+      syncThemeUI();
+    });
+
+    // 3. Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 4. Project Category Filter Tabs
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+
+        // Update active button styling
+        filterButtons.forEach((b) => {
+          b.classList.remove('btn-primary', 'active');
+          b.classList.add('theme-card', 'theme-muted');
+        });
+        btn.classList.remove('theme-card', 'theme-muted');
+        btn.classList.add('btn-primary', 'active');
+
+        // Filter cards smoothly
+        projectCards.forEach((card) => {
+          const categories = (card.getAttribute('data-categories') || '').split(' ');
+          if (selected === 'all' || categories.includes(selected)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // 5. Copy Email to Clipboard with Toast Feedback
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+      toastMessage.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+      }, 2800);
+    }
+
+    function copyEmailToClipboard() {
+      const email = 'varshakaturu@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied varshakaturu@gmail.com to clipboard');
+      } catch (err) {
+        showToast('Email: varshakaturu@gmail.com');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 6. Quick Message Form Handler (Confirmation + Mailto Launch)
+    const contactForm = document.getElementById('contactForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const email = document.getElementById('senderEmail').value.trim();
+      const message = document.getElementById('senderMessage').value.trim();
+
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+
+      formFeedback.textContent = `Thanks, ${name}! Opening your email client to send your note...`;
+      formFeedback.classList.remove('hidden');
+      showToast('Opening mail client...');
+
+      try {
+        window.open(`mailto:varshakaturu@gmail.com?subject=${subject}&body=${body}`, '_top');
+      } catch (err) {
+        window.location.href = `mailto:varshakaturu@gmail.com?subject=${subject}&body=${body}`;
+      }
+      contactForm.reset();
+    });
+
+    // 7. Gentle Scroll-Reveal Animation
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08 }
+      );
+      revealElements.forEach((el) => observer.observe(el));
+    } else {
+      revealElements.forEach((el) => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
